@@ -48,8 +48,11 @@ tragedy changes Jess's life forever.
 *We should appreciate the people we love because
 we never know how much time we have with them.*
 
----
+## Final Thoughts
 
-Created by **Danibhoy Corrales**
+This movie reminds me to value friendship,
+imagination, and every moment in life.
+
+Created by **Axie Campollo**
 
 [Learn more about the movie](https://en.wikipedia.org/wiki/Bridge_to_Terabithia_(2007_film))
